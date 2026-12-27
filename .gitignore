@@ -1,0 +1,10 @@
+cpp/settle
+cpp/settle_mpi
+runs/
+*.mat
+*.avi
+*.mp4
+out*.txt
+run*.txt
+*.asv
+__pycache__/
