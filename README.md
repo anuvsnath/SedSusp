@@ -1,4 +1,4 @@
-# particle-settling
+# SedSusp
 
 Simulation of **sedimenting, hydrodynamically interacting particles** at zero or small
 Reynolds number, with or without particle inertia (Stokes number St).
